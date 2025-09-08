@@ -14,6 +14,16 @@
   * {
     transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
   }
+
+  /* ✅ Input text fix */
+  input {
+    color: white !important;
+    background-color: transparent; /* makes background blend with dark theme */
+  }
+
+  input::placeholder {
+    color: #cccccc; /* light gray placeholder */
+  }
 }
 
 @layer utilities {
